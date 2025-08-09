@@ -1,0 +1,26 @@
+[package]
+name = "websocket2can"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+prost = "0.12"
+env_logger = "0.11.5"
+clap = { version = "4.5.20", features = ["derive"] }
+ctrlc = "3.4.5"
+anyhow = "1.0.91"
+futures-channel = "0.3.31"
+futures-util = "0.3.31"
+tokio = { version = "1.41.0", features = ["full"] }
+socketcan = { version = "3.3.0", features = ["tokio"] }
+tokio-util = "0.7.12"
+hyper-tungstenite = "0.18.0"
+hyper = { version = "1.5.2", features = ["http1", "server"] }
+hyper-util = { version = "0.1.10", features = ["tokio"] }
+tokio-tungstenite = "0.27.0"
+tungstenite = "0.27.0"
+http-body-util = "0.1.2"
+log = { version = "0.4.22", features = ["std"] }
+
+[build-dependencies]
+prost-build = "0.12"

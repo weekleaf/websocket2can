@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package msg;
+
+message cmd {
+    string cmd = 1;
+}
+
+message motor {
+    float spd = 1;
+}
